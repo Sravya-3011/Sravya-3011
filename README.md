@@ -1,3 +1,4 @@
+
 <!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
@@ -9,7 +10,7 @@
 <h3>Building intelligent, scalable and user-friendly software</h3>
 
 <img src="https://img.shields.io/badge/B.Tech-CSE-4338CA?style=for-the-badge&logo=graduationcap&logoColor=white"/>
-<img src="https://img.shields.io/badge/Specialization-Generative_AI-7C3AED?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/Specialization-Generative_AI-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/CGPA-9.23%2F10-059669?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Batch-2028-0891B2?style=for-the-badge"/>
 
@@ -18,12 +19,15 @@
 <a href="https://www.linkedin.com/in/chakka-sravyanjali-3017a2333/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="mailto:sravyanjalichakka1@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 <a href="https://leetcode.com/u/kl2400032052/">
 <img src="https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
+
 <a href="https://github.com/Sravya-3011/sravyanjali-portfolio">
 <img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
@@ -53,27 +57,31 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🎓 Education
+<h3>🎓 Education</h3>
 
-- **University:** KL University
-- **Degree:** B.Tech CSE
-- **Specialization:** Generative AI
-- **CGPA:** 9.23/10
-- **Graduation:** 2028
+<ul>
+<li><b>University:</b> KL University</li>
+<li><b>Degree:</b> B.Tech CSE</li>
+<li><b>Specialization:</b> Generative AI</li>
+<li><b>CGPA:</b> 9.23/10</li>
+<li><b>Graduation:</b> 2028</li>
+</ul>
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 Career Focus
+<h3>🚀 Career Focus</h3>
 
-- Software Development
-- Full Stack Development
-- Generative AI
-- REST API Integration
-- Software Engineering
-- Problem Solving
+<ul>
+<li>Software Development</li>
+<li>Full Stack Development</li>
+<li>Generative AI</li>
+<li>REST API Integration</li>
+<li>Software Engineering</li>
+<li>Problem Solving</li>
+</ul>
 
 </td>
 </tr>
@@ -105,20 +113,24 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/AI_Project-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Team_Project-0891B2?style=for-the-badge"/>
 
-**AI-Powered Account Opening & KYC Queue Optimizer**
+<b>AI-Powered Account Opening & KYC Queue Optimizer</b>
 
-- Bank queue monitoring
-- Waiting-time analysis
-- Bottleneck detection
-- Gemini AI recommendations
-- Frontend API integration
+<ul>
+<li>Bank queue monitoring</li>
+<li>Waiting-time analysis</li>
+<li>Bottleneck detection</li>
+<li>Gemini AI recommendations</li>
+<li>Frontend API integration</li>
+</ul>
 
-**Tech Stack**
+<b>Tech Stack</b>
 
-`React` `Java` `Spring Boot` `Gemini API`
+<code>React</code> <code>Java</code> <code>Spring Boot</code> <code>Gemini API</code>
+
+<br/><br/>
 
 <a href="https://github.com/Balabharath2630/TCS-AI-Hackathon-2026">
-<img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View_Repository-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -129,20 +141,24 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/Backend_Project-2563EB?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/REST_API-0891B2?style=for-the-badge"/>
 
-**City Data Management Service**
+<b>City Data Management Service</b>
 
-- RESTful CRUD operations
-- PostgreSQL integration
-- Docker containerization
-- Docker Compose deployment
-- Swagger documentation
+<ul>
+<li>RESTful CRUD operations</li>
+<li>PostgreSQL integration</li>
+<li>Docker containerization</li>
+<li>Docker Compose deployment</li>
+<li>Swagger documentation</li>
+</ul>
 
-**Tech Stack**
+<b>Tech Stack</b>
 
-`Java` `Spring Boot` `PostgreSQL` `Docker`
+<code>Java</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code>
+
+<br/><br/>
 
 <a href="https://github.com/Sravya-3011/CityProject">
-<img src="https://img.shields.io/badge/View_Project-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View_Repository-2563EB?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -156,17 +172,25 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/Full_Stack-059669?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/SOA-0D9488?style=for-the-badge"/>
 
-**Yoga Session Management System**
+<b>Yoga Session Management System</b>
 
-- Full-stack application
-- RESTful CRUD operations
-- React and Spring Boot integration
-- Docker-based deployment
-- Swagger API testing
+<ul>
+<li>Full-stack application</li>
+<li>RESTful CRUD operations</li>
+<li>React and Spring Boot integration</li>
+<li>Docker-based deployment</li>
+<li>Swagger API testing</li>
+</ul>
 
-**Tech Stack**
+<b>Tech Stack</b>
 
-`React` `Spring Boot` `PostgreSQL` `Docker`
+<code>React</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Docker</code>
+
+<br/><br/>
+
+<a href="https://github.com/Sravya-3011/SOA-DOCKER_ASSIGNMENT_2400032052">
+<img src="https://img.shields.io/badge/View_Repository-059669?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
@@ -176,17 +200,25 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/Backend-DB2777?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Database-D97706?style=for-the-badge"/>
 
-**Event and Ticket Management System**
+<b>Event and Ticket Management System</b>
 
-- Event management
-- Ticket booking functionality
-- REST API development
-- Database integration
-- Maintainable backend architecture
+<ul>
+<li>Event management</li>
+<li>Ticket booking functionality</li>
+<li>REST API development</li>
+<li>Database integration</li>
+<li>Maintainable backend architecture</li>
+</ul>
 
-**Tech Stack**
+<b>Tech Stack</b>
 
-`Java` `Spring Boot` `MySQL` `REST API`
+<code>Java</code> <code>Spring Boot</code> <code>MySQL</code> <code>REST API</code>
+
+<br/><br/>
+
+<a href="https://github.com/GogisettyTulasi/soa-sdp-s51-Team08">
+<img src="https://img.shields.io/badge/View_Repository-DB2777?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
@@ -199,20 +231,24 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/Frontend-7C3AED?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Responsive-0891B2?style=for-the-badge"/>
 
-**Personal Developer Portfolio**
+<b>Personal Developer Portfolio</b>
 
-- Responsive user interface
-- Project showcase
-- Professional profile integration
-- Interactive navigation
-- Modern visual design
+<ul>
+<li>Responsive user interface</li>
+<li>Project showcase</li>
+<li>Professional profile integration</li>
+<li>Interactive navigation</li>
+<li>Modern visual design</li>
+</ul>
 
-**Tech Stack**
+<b>Tech Stack</b>
 
-`React` `Vite` `JavaScript` `CSS`
+<code>React</code> <code>Vite</code> <code>JavaScript</code> <code>CSS</code>
+
+<br/><br/>
 
 <a href="https://github.com/Sravya-3011/sravyanjali-portfolio">
-<img src="https://img.shields.io/badge/View_Project-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/View_Repository-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </td>
@@ -222,12 +258,14 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 
 <img src="https://img.shields.io/badge/Software_Engineering-4F46E5?style=for-the-badge"/>
 
-- Full-stack architecture
-- AI-powered applications
-- API integration
-- Database management
-- Containerized deployment
-- Software engineering practices
+<ul>
+<li>Full-stack architecture</li>
+<li>AI-powered applications</li>
+<li>API integration</li>
+<li>Database management</li>
+<li>Containerized deployment</li>
+<li>Software engineering practices</li>
+</ul>
 
 </td>
 </tr>
@@ -241,7 +279,7 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 
 <br/>
 
-### 💻 Programming Languages
+<h3>💻 Programming Languages</h3>
 
 <p>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
@@ -249,7 +287,7 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-### 🎨 Frontend Development
+<h3>🎨 Frontend Development</h3>
 
 <p>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
@@ -258,7 +296,7 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white"/>
 </p>
 
-### ⚙️ Backend Development
+<h3>⚙️ Backend Development</h3>
 
 <p>
 <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
@@ -266,7 +304,7 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white"/>
 </p>
 
-### 🗄️ Databases
+<h3>🗄️ Databases</h3>
 
 <p>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
@@ -275,7 +313,7 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/MySQL_Workbench-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
 </p>
 
-### 🛠️ Development Tools
+<h3>🛠️ Development Tools</h3>
 
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
@@ -286,7 +324,7 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black"/>
 </p>
 
-### 🐳 DevOps & Deployment
+<h3>🐳 DevOps & Deployment</h3>
 
 <p>
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
@@ -296,7 +334,7 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900"/>
 </p>
 
-### 🤖 AI Tools
+<h3>🤖 AI Tools</h3>
 
 <p>
 <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
@@ -315,7 +353,7 @@ My goal is to become a Software Developer who builds reliable, scalable and user
 <tr>
 <td width="50%" valign="top">
 
-### 🏆 AWS Certified Cloud Practitioner
+<h3>🏆 AWS Cloud Practitioner</h3>
 
 <img src="https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
 
@@ -324,20 +362,20 @@ Foundational knowledge of AWS services and cloud concepts.
 </td>
 <td width="50%" valign="top">
 
-### 🏆 GitHub Copilot Certification
+<h3>🏆 GitHub Copilot Certification</h3>
 
 <img src="https://img.shields.io/badge/GitHub_Copilot-Certified-6E40C9?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
 
 AI-assisted software development and coding productivity.
 
-[Verify Credential](https://learn.microsoft.com/en-us/users/chakkasravyanjali-8221/credentials/certification/github-copilot?tab=credentials-tab)
+<a href="https://learn.microsoft.com/en-us/users/chakkasravyanjali-8221/credentials/certification/github-copilot?tab=credentials-tab">Verify Credential</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🏆 J.P. Morgan
+<h3>🏆 J.P. Morgan</h3>
 
 <img src="https://img.shields.io/badge/J.P._Morgan-Software_Engineering-117ACA?style=for-the-badge"/>
 
@@ -346,7 +384,7 @@ Software Engineering Virtual Experience.
 </td>
 <td width="50%" valign="top">
 
-### 🏆 Linguaskill B1
+<h3>🏆 Linguaskill B1</h3>
 
 <img src="https://img.shields.io/badge/Linguaskill-B1-059669?style=for-the-badge"/>
 
@@ -392,6 +430,22 @@ English language proficiency certification.
 
 ---
 
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:4C1D95,50:7C3AED,100:06B6D4&height=60&section=header&text=Contribution%20Snake&fontSize=28&fontColor=FFFFFF&fontAlignY=65"/>
+
+<br/>
+
+<p align="center">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sravya-3011/Sravya-3011/output/github-contribution-grid-snake-dark.svg"/>
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sravya-3011/Sravya-3011/output/github-contribution-grid-snake.svg"/>
+<img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Sravya-3011/Sravya-3011/output/github-contribution-grid-snake.svg"/>
+</picture>
+</p>
+
+---
+
 <!-- ================= CURRENTLY LEARNING ================= -->
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:831843,50:BE185D,100:EC4899&height=60&section=header&text=Currently%20Working%20On&fontSize=28&fontColor=FFFFFF&fontAlignY=65"/>
@@ -431,21 +485,27 @@ English language proficiency certification.
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
+<a href="https://github.com/Sravya-3011/sravyanjali-portfolio">
+<img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
 <br/><br/>
 
-**📧 Email:** [sravyanjalichakka1@gmail.com](mailto:sravyanjalichakka1@gmail.com)
-
-**💼 LinkedIn:** [Chakka Sravyanjali](https://www.linkedin.com/in/chakka-sravyanjali-3017a2333/)
+<b>📧 Email:</b> <a href="mailto:sravyanjalichakka1@gmail.com">sravyanjalichakka1@gmail.com</a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Open_to_Internships-059669?style=for-the-badge&logo=checkmarx&logoColor=white"/>
+<b>💼 LinkedIn:</b> <a href="https://www.linkedin.com/in/chakka-sravyanjali-3017a2333/">Chakka Sravyanjali</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Open_to_Internships-059669?style=for-the-badge"/>
 
 <h3>Software Developer Intern | SDE Intern | Full Stack Intern</h3>
 
 <br/>
 
-### ✨ Building software that solves real-world problems.
+<h3>✨ Building software that solves real-world problems.</h3>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,35:7C3AED,70:4338CA,100:14213D&height=120&section=footer"/>
 
