@@ -240,9 +240,11 @@ Personal developer portfolio showcasing projects, skills and professional achiev
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sravya-3011&theme=github-compact&bg_color=F0FDFA&color=134E4A&line=0D9488&point=6366F1&area=true&hide_border=true" alt="GitHub Contribution Graph"/>
+<img width="100%" src="https://ghchart.rshah.org/0D9488/Sravya-3011" alt="GitHub Contribution Graph"/>
 
 </div>
+
+---
 
 ---
 
